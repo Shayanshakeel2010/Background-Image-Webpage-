@@ -1,0 +1,11 @@
+body{
+background-color: wheat;
+
+}
+.pic{
+  border-radius: 20%;
+  position: absolute;
+  left: 55%;
+  width: 500px;
+  height: 600px;
+}
