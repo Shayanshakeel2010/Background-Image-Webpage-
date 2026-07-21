@@ -11,23 +11,7 @@ A simple and visually appealing **HTML & CSS** project that demonstrates how to 
 * 💻 Built with pure HTML5 & CSS3
 * ✨ Clean and beginner-friendly code
 
-## 🛠️ Technologies Used
 
-* HTML5
-* CSS3
-
-## 📸 Preview
-
-A modern webpage featuring a beautiful background image, an attractive background color, and informative text with a clean and elegant layout.
-
-## 📂 Project Structure
-
-```text
-📁 Project
- ├── index.html
- ├── style.css
- └── README.md
-```
 
 ## 🎯 What I Learned
 
@@ -36,6 +20,9 @@ A modern webpage featuring a beautiful background image, an attractive backgroun
 * Styling webpage content
 * Creating responsive layouts
 * Improving webpage design with HTML & CSS
+
+## Live Demo
+   https://shoaib-akhtar.netlify.app/
 
 ## 👨‍💻 Author
 
